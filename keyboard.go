@@ -3,10 +3,15 @@ package keyboard
 
 import (
 	"bufio"
+	"fmt"
 	"os"
 	"strconv"
 	"strings"
 )
+
+func main() {
+	fmt.Println("Hello World!")
+}
 
 // GetFloat reads a floating-point number from the keyboard
 // It returns the number read and any error encountered
